@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import { trackEvent, EVENTS } from "@/lib/analytics";
+import OrderOnlineMenu from "@/components/OrderOnlineMenu";
 
 const IMG_BASE = "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/";
 const HERO_FILES = [
@@ -106,15 +107,7 @@ export default function HeroSection() {
           >
             View Menu
           </a>
-          <a
-            href="https://getsauce.com/order/ba-li-cafe/menu?utm_source=wp-site&utm_medium=order-now"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackEvent(EVENTS.ONLINE_ORDER_CLICK)}
-            className="border border-white/50 text-white px-8 py-3.5 rounded-full font-body font-medium text-sm tracking-wide hover:bg-white/10 transition-colors"
-          >
-            Order Now
-          </a>
+          <OrderOnlineMenu variant="hero" label="Order Now" />
         </motion.div>
       </div>
 

@@ -36,9 +36,10 @@ const TRIGGER_STYLES = {
   outline: "gap-1.5 border border-primary/40 text-primary px-4 py-2 hover:bg-primary/5",
   mobile: "w-full justify-center gap-2 border border-primary/40 text-primary px-5 py-3 hover:bg-primary/5",
   floating: "gap-2 bg-primary text-primary-foreground px-5 py-3.5 shadow-xl hover:bg-primary/90",
+  hero: "gap-2 border border-white/50 text-white px-8 py-3.5 tracking-wide hover:bg-white/10",
 };
 
-export default function OrderOnlineMenu({ variant = "outline", onSelect, className = "" }) {
+export default function OrderOnlineMenu({ variant = "outline", label = "Order Online", onSelect, className = "" }) {
   const iconClass = variant === "outline" ? "w-3.5 h-3.5" : "w-4 h-4";
 
   return (
@@ -47,10 +48,10 @@ export default function OrderOnlineMenu({ variant = "outline", onSelect, classNa
         className={`group inline-flex items-center rounded-full font-body text-sm font-medium transition-colors ${TRIGGER_STYLES[variant]} ${className}`}
       >
         <ShoppingBag className={iconClass} />
-        Order Online
+        {label}
         <ChevronDown className={`${iconClass} transition-transform duration-200 group-data-[state=open]:rotate-180`} />
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" className="w-60 p-1.5">
+      <DropdownMenuContent align={variant === "hero" ? "center" : "end"} className="w-60 p-1.5">
         {ORDER_PROVIDERS.map((provider) => (
           <DropdownMenuItem key={provider.id} asChild>
             <a
