@@ -3,7 +3,7 @@ import { Menu, X, Phone } from "lucide-react";
 import OrderOnlineMenu from "@/components/OrderOnlineMenu";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link, useLocation } from "react-router-dom";
-import { trackEvent, EVENTS } from "@/lib/analytics";
+import { trackEvent, trackFb, EVENTS } from "@/lib/analytics";
 
 const LOGO_URL = "https://media.base44.com/images/public/user_685dc1d82e4f2c14c54f4a0d/4fa3237c0_WhatsAppImage2026-04-27at122434.jpg";
 
@@ -58,7 +58,10 @@ export default function Navbar() {
           <OrderOnlineMenu variant="outline" />
           <a
             href="tel:+17544443770"
-            onClick={() => trackEvent(EVENTS.PHONE_TAP)}
+            onClick={() => {
+              trackEvent(EVENTS.PHONE_TAP);
+              trackFb("Contact");
+            }}
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 rounded-full text-sm font-medium hover:bg-primary/90 transition-colors">
             <Phone className="w-4 h-4" />
             Call Now
@@ -96,7 +99,10 @@ export default function Navbar() {
             <OrderOnlineMenu variant="mobile" onSelect={() => setOpen(false)} />
             <a
             href="tel:+17544443770"
-            onClick={() => trackEvent(EVENTS.PHONE_TAP)}
+            onClick={() => {
+              trackEvent(EVENTS.PHONE_TAP);
+              trackFb("Contact");
+            }}
             className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-5 py-3 rounded-full text-sm font-medium">
               <Phone className="w-4 h-4" />
               Call Now

@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Shield, Award, Star, Utensils, Coffee } from "lucide-react";
+import { trackFb, trackFbCustom } from "@/lib/analytics";
 
 const PHONE = "+17544443770";
 const DIRECTIONS_URL = "https://maps.google.com/?q=4433+Stirling+Rd+Hollywood+FL+33314";
@@ -71,6 +72,7 @@ export default function TrustSection() {
           <div className="flex gap-3">
             <a
               href={`tel:${PHONE}`}
+              onClick={() => trackFb("Contact")}
               className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 rounded-full text-sm font-medium hover:bg-primary/90 transition-colors"
             >
               Call Us
@@ -79,6 +81,7 @@ export default function TrustSection() {
               href={DIRECTIONS_URL}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackFbCustom("GetDirections")}
               className="inline-flex items-center gap-2 border border-primary/40 text-primary px-5 py-2.5 rounded-full text-sm font-medium hover:bg-primary/5 transition-colors"
             >
               Get Directions

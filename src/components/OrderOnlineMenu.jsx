@@ -9,7 +9,7 @@ import {
 import sauceLogo from "@/components/logos/sauce-logo.svg";
 import uberEatsLogo from "@/components/logos/ubereats-logo.svg";
 import doorDashLogo from "@/components/logos/doordash-logo.svg";
-import { trackEvent, EVENTS } from "@/lib/analytics";
+import { trackEvent, trackFb, EVENTS } from "@/lib/analytics";
 
 export const ORDER_PROVIDERS = [
   {
@@ -60,6 +60,7 @@ export default function OrderOnlineMenu({ variant = "outline", label = "Order On
               rel="noopener noreferrer"
               onClick={() => {
                 trackEvent(EVENTS.ONLINE_ORDER_CLICK, { provider: provider.id });
+                trackFb("InitiateCheckout", { content_name: provider.name });
                 if (onSelect) onSelect();
               }}
               className="flex cursor-pointer items-center gap-3 px-2.5 py-2.5"

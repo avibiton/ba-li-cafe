@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { MapPin, Clock, Car } from "lucide-react";
-import { trackEvent, EVENTS } from "@/lib/analytics";
+import { trackEvent, trackFbCustom, EVENTS } from "@/lib/analytics";
 
 const hours = [
   { day: "Monday", time: "10:00 AM – 10:00 PM" },
@@ -72,7 +72,10 @@ export default function LocationSection() {
                   href="https://maps.google.com/?q=4433+Stirling+Rd+Hollywood+FL+33314"
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={() => trackEvent(EVENTS.DIRECTIONS_CLICK)}
+                  onClick={() => {
+                    trackEvent(EVENTS.DIRECTIONS_CLICK);
+                    trackFbCustom("GetDirections");
+                  }}
                   className="font-body text-sm text-primary hover:underline mt-1 inline-block"
                 >
                   Get Directions →

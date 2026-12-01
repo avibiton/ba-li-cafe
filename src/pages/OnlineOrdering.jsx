@@ -4,7 +4,7 @@ import Footer from "../components/Footer";
 import { motion } from "framer-motion";
 import { ShoppingBag } from "lucide-react";
 import { useSEO } from "@/lib/seo";
-import { trackEvent, EVENTS } from "@/lib/analytics";
+import { trackEvent, trackFb, EVENTS } from "@/lib/analytics";
 
 export default function OnlineOrdering() {
   useSEO({
@@ -37,7 +37,10 @@ export default function OnlineOrdering() {
           </p>
           <a
             href="tel:+17544443770"
-            onClick={() => trackEvent(EVENTS.PHONE_TAP)}
+            onClick={() => {
+              trackEvent(EVENTS.PHONE_TAP);
+              trackFb("Contact");
+            }}
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-3.5 rounded-full font-body font-medium hover:bg-primary/90 transition-colors"
           >
             Call to Order

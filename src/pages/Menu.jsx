@@ -5,7 +5,7 @@ import { ImageOff, Loader2 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import ImageLightbox from "@/components/ImageLightbox";
 import { useSEO } from "@/lib/seo";
-import { trackEvent, EVENTS } from "@/lib/analytics";
+import { trackEvent, trackFb, EVENTS } from "@/lib/analytics";
 
 const BG_URL = "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/25be153bd_WhatsAppImage2026-04-27at1224361.jpg";
 
@@ -68,6 +68,7 @@ export default function MenuPage() {
     };
     load().catch(() => setLoading(false));
     trackEvent(EVENTS.MENU_VIEW);
+    trackFb("ViewContent", { content_name: "Menu" });
   }, []);
 
   const activeItems = items

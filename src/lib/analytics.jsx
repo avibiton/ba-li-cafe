@@ -8,6 +8,26 @@ export const EVENTS = {
   CONTACT_FORM_SUBMIT: "contact_form_submit",
 };
 
+export function trackFb(eventName, params = {}) {
+  try {
+    if (typeof window !== "undefined" && window.fbq) {
+      window.fbq("track", eventName, params);
+    }
+  } catch (e) {
+    // Pixel not loaded yet
+  }
+}
+
+export function trackFbCustom(eventName, params = {}) {
+  try {
+    if (typeof window !== "undefined" && window.fbq) {
+      window.fbq("trackCustom", eventName, params);
+    }
+  } catch (e) {
+    // Pixel not loaded yet
+  }
+}
+
 export function trackEvent(eventName, properties = {}) {
   try {
     base44.analytics.track({ eventName, properties });

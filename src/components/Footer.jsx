@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Mail } from "lucide-react";
 import { ORDER_PROVIDERS } from "@/components/OrderOnlineMenu";
+import { trackFb } from "@/lib/analytics";
 
 const LOGO_URL = "https://media.base44.com/images/public/user_685dc1d82e4f2c14c54f4a0d/4fa3237c0_WhatsAppImage2026-04-27at122434.jpg";
 
@@ -61,6 +62,7 @@ export default function Footer() {
                   href={link.path}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackFb("InitiateCheckout", { content_name: link.label.replace("Order on ", "") })}
                   className="block font-body text-sm text-background/60 hover:text-background transition-colors">
                   {link.label}
                 </a>

@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/components/ui/use-toast";
-import { trackEvent, EVENTS } from "@/lib/analytics";
+import { trackEvent, trackFb, trackFbCustom, EVENTS } from "@/lib/analytics";
 
 export default function ContactSection() {
   const { toast } = useToast();
@@ -60,7 +60,10 @@ export default function ContactSection() {
             <div className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-1 lg:grid-cols-3 gap-4 mt-8">
               <a
                 href="tel:+17544443770"
-                onClick={() => trackEvent(EVENTS.PHONE_TAP)}
+                onClick={() => {
+                  trackEvent(EVENTS.PHONE_TAP);
+                  trackFb("Contact");
+                }}
                 className="flex flex-col items-center gap-3 p-6 rounded-xl bg-card hover:shadow-md transition-shadow text-center"
               >
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
@@ -72,7 +75,10 @@ export default function ContactSection() {
                 href="https://maps.google.com/?q=4433+Stirling+Rd+Hollywood+FL+33314"
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackEvent(EVENTS.DIRECTIONS_CLICK)}
+                onClick={() => {
+                  trackEvent(EVENTS.DIRECTIONS_CLICK);
+                  trackFbCustom("GetDirections");
+                }}
                 className="flex flex-col items-center gap-3 p-6 rounded-xl bg-card hover:shadow-md transition-shadow text-center"
               >
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
