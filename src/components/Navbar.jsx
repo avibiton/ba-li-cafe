@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
-import { Menu, X, Phone, ShoppingBag } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
+import OrderOnlineMenu from "@/components/OrderOnlineMenu";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link, useLocation } from "react-router-dom";
 import { trackEvent, EVENTS } from "@/lib/analytics";
@@ -54,15 +55,7 @@ export default function Navbar() {
               {link.label}
             </Link>
           )}
-          <a
-            href="https://getsauce.com/order/ba-li-cafe/menu?utm_source=wp-site&utm_medium=order-now"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackEvent(EVENTS.ONLINE_ORDER_CLICK)}
-            className="inline-flex items-center gap-1.5 border border-primary/40 text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary/5 transition-colors">
-            <ShoppingBag className="w-3.5 h-3.5" />
-            Order Online
-          </a>
+          <OrderOnlineMenu variant="outline" />
           <a
             href="tel:+17544443770"
             onClick={() => trackEvent(EVENTS.PHONE_TAP)}
@@ -100,15 +93,7 @@ export default function Navbar() {
                 {link.label}
               </Link>
           )}
-            <a
-              href="https://getsauce.com/order/ba-li-cafe/menu?utm_source=wp-site&utm_medium=order-now"
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => { setOpen(false); trackEvent(EVENTS.ONLINE_ORDER_CLICK); }}
-              className="inline-flex items-center gap-2 border border-primary/40 text-primary px-5 py-3 rounded-full text-sm font-medium justify-center">
-              <ShoppingBag className="w-4 h-4" />
-              Order Online
-            </a>
+            <OrderOnlineMenu variant="mobile" onSelect={() => setOpen(false)} />
             <a
             href="tel:+17544443770"
             onClick={() => trackEvent(EVENTS.PHONE_TAP)}

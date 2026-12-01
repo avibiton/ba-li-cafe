@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Instagram, Facebook, Mail } from "lucide-react";
+import { ORDER_PROVIDERS } from "@/components/OrderOnlineMenu";
 
 const LOGO_URL = "https://media.base44.com/images/public/user_685dc1d82e4f2c14c54f4a0d/4fa3237c0_WhatsAppImage2026-04-27at122434.jpg";
 
@@ -48,7 +49,11 @@ export default function Footer() {
                 { label: "Menu", path: "/menu" },
                 { label: "Gallery", path: "/gallery" },
                 { label: "Find Us", path: "/find-us" },
-                { label: "Order Online", path: "https://getsauce.com/order/ba-li-cafe/menu?utm_source=wp-site&utm_medium=order-now", external: true },
+                ...ORDER_PROVIDERS.map((p) => ({
+                  label: `Order on ${p.name}`,
+                  path: p.href,
+                  external: true,
+                })),
               ].map((link) =>
               link.external ? (
                 <a
