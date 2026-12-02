@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
+import { sizedImage, imageSrcSet } from "@/lib/image";
 
 const images = [
   { src: "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/ecdd8f5bf_BALIbyadirnaphotography-1.JPG", alt: "BALI cafe storefront" },
@@ -57,8 +58,12 @@ export default function GallerySection() {
               onClick={() => setLightbox(img)}
             >
               <img
-                src={img.src}
+                src={sizedImage(img.src, 500, 500, 70)}
+                srcSet={imageSrcSet(img.src, [[400, 400, 68], [700, 700, 72]])}
+                sizes="(max-width: 640px) 50vw, (max-width: 768px) 33vw, 25vw"
                 alt={img.alt}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
             </motion.div>
@@ -86,8 +91,9 @@ export default function GallerySection() {
               initial={{ scale: 0.9, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.9, opacity: 0 }}
-              src={lightbox.src}
+              src={sizedImage(lightbox.src, 1400, 1400, 75)}
               alt={lightbox.alt}
+              decoding="async"
               className="max-w-full max-h-[85vh] object-contain rounded-lg"
               onClick={(e) => e.stopPropagation()}
             />

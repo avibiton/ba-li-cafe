@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import ImageLightbox from "@/components/ImageLightbox";
 import { useSEO } from "@/lib/seo";
 import { trackEvent, trackFb, EVENTS } from "@/lib/analytics";
+import { sizedImage } from "@/lib/image";
 
 const BG_URL = "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/25be153bd_WhatsAppImage2026-04-27at1224361.jpg";
 
@@ -21,6 +22,8 @@ function MenuItemCard({ item, onOpen }) {
           <img
             src={item.image_url}
             alt={item.name}
+            loading="lazy"
+            decoding="async"
             onClick={() => onOpen(item.image_url, item.name)}
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 cursor-zoom-in"
           />
@@ -79,7 +82,7 @@ export default function MenuPage() {
     <div className="min-h-screen bg-background">
       <Navbar />
       <div className="relative py-24 px-5 md:px-8 overflow-hidden">
-        <img src={BG_URL} alt="BALI Cafe" className="absolute inset-0 w-full h-full object-cover" />
+        <img src={sizedImage(BG_URL, 1920, 700, 65)} alt="BALI Cafe" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
         <div className="relative max-w-7xl mx-auto">
           <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-3">BALI Menu</h1>

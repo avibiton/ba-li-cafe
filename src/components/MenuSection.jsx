@@ -92,6 +92,8 @@ export default function MenuSection() {
                         <img
                           src={item.image_url}
                           alt={item.name}
+                          loading="lazy"
+                          decoding="async"
                           onClick={() => setLightbox({ open: true, image: item.image_url, alt: item.name })}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 cursor-zoom-in"
                         />

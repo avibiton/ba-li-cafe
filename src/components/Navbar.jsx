@@ -4,6 +4,7 @@ import OrderOnlineMenu from "@/components/OrderOnlineMenu";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link, useLocation } from "react-router-dom";
 import { trackEvent, trackFb, EVENTS } from "@/lib/analytics";
+import { sizedImage } from "@/lib/image";
 
 const LOGO_URL = "https://media.base44.com/images/public/user_685dc1d82e4f2c14c54f4a0d/4fa3237c0_WhatsAppImage2026-04-27at122434.jpg";
 
@@ -40,8 +41,11 @@ export default function Navbar() {
         {/* Logo */}
         <Link to="/" className="flex items-center gap-3">
           <img
-            src={LOGO_URL}
+            src={sizedImage(LOGO_URL, 96, 96, 80)}
             alt="BALI Cafe Logo"
+            width="48"
+            height="48"
+            decoding="async"
             className="h-12 w-12 rounded-full object-cover" />
         </Link>
 

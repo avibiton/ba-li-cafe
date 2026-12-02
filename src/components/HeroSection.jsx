@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import { trackEvent, EVENTS } from "@/lib/analytics";
 import OrderOnlineMenu from "@/components/OrderOnlineMenu";
+import { sizedImage } from "@/lib/image";
 
 const IMG_BASE = "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/";
 const HERO_FILES = [
@@ -84,8 +85,9 @@ export default function HeroSection() {
             className="flex items-center justify-center gap-2 mb-10"
           >
             <img
-              src="https://media.base44.com/images/public/69ef94d7191be235637bbdb4/fd92cac83_ORB_LOGO.jpg"
+              src={sizedImage("https://media.base44.com/images/public/69ef94d7191be235637bbdb4/fd92cac83_ORB_LOGO.jpg", 120, 120, 80)}
               alt="ORB Kosher Certification"
+              decoding="async"
               className="h-9 w-auto rounded bg-white/95 p-0.5 object-contain"
             />
             <span className="font-body text-xs tracking-wide text-white/80">

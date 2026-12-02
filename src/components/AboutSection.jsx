@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { sizedImage, imageSrcSet } from "@/lib/image";
 
 const ABOUT_IMG_1 = "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/ecdd8f5bf_BALIbyadirnaphotography-1.JPG";
 const ABOUT_IMG_2 = "https://media.base44.com/images/public/user_685dc1d82e4f2c14c54f4a0d/c55b6f1b0_WhatsAppImage2026-04-27at122435.jpeg";
@@ -19,15 +20,21 @@ export default function AboutSection() {
           >
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden">
               <img
-                src={ABOUT_IMG_1}
+                src={sizedImage(ABOUT_IMG_1, 900, 1125, 72)}
+                srcSet={imageSrcSet(ABOUT_IMG_1, [[600, 750, 70], [900, 1125, 72]])}
+                sizes="(max-width: 768px) 100vw, 45vw"
                 alt="BALI Cafe interior with tropical decor and warm lighting"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="absolute -bottom-6 -right-4 md:-right-8 w-40 md:w-52 aspect-square rounded-2xl overflow-hidden border-4 border-background shadow-xl">
               <img
-                src={ABOUT_IMG_2}
+                src={sizedImage(ABOUT_IMG_2, 500, 500, 72)}
                 alt="Good vibes neon sign inside BALI Cafe"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover"
               />
             </div>

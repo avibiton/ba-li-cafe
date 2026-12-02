@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Instagram, Facebook, Mail } from "lucide-react";
 import { ORDER_PROVIDERS } from "@/components/OrderOnlineMenu";
 import { trackFb } from "@/lib/analytics";
+import { sizedImage } from "@/lib/image";
 
 const LOGO_URL = "https://media.base44.com/images/public/user_685dc1d82e4f2c14c54f4a0d/4fa3237c0_WhatsAppImage2026-04-27at122434.jpg";
 
@@ -15,8 +16,12 @@ export default function Footer() {
           <div className="sm:col-span-2 md:col-span-1">
             <div className="flex items-center gap-3 mb-4">
               <img
-                src={LOGO_URL}
+                src={sizedImage(LOGO_URL, 96, 96, 80)}
                 alt="BALI Cafe Logo"
+                width="40"
+                height="40"
+                loading="lazy"
+                decoding="async"
                 className="h-10 w-10 rounded-full object-cover" />
               
               <span className="font-heading text-lg font-semibold text-background">
@@ -29,8 +34,10 @@ export default function Footer() {
             </p>
             <div className="flex items-center gap-3 mt-4">
               <img
-                src="https://media.base44.com/images/public/69ef94d7191be235637bbdb4/fd92cac83_ORB_LOGO.jpg"
+                src={sizedImage("https://media.base44.com/images/public/69ef94d7191be235637bbdb4/fd92cac83_ORB_LOGO.jpg", 160, 160, 80)}
                 alt="ORB Kosher Certification"
+                loading="lazy"
+                decoding="async"
                 className="h-16 w-auto object-contain bg-white/95 rounded-md p-1"
               />
               <span className="font-body text-xs text-background/60 leading-snug">
