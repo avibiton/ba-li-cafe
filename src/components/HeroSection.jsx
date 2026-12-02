@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowDown } from "lucide-react";
-import { trackEvent, EVENTS } from "@/lib/analytics";
+import { trackEvent, trackFb, EVENTS } from "@/lib/analytics";
 import OrderOnlineMenu from "@/components/OrderOnlineMenu";
 import { sizedImage } from "@/lib/image";
 
@@ -104,7 +104,10 @@ export default function HeroSection() {
         >
           <a
             href="#menu"
-            onClick={() => trackEvent(EVENTS.MENU_VIEW)}
+            onClick={() => {
+              trackEvent(EVENTS.MENU_VIEW);
+              trackFb("ViewContent", { content_name: "Menu" });
+            }}
             className="bg-white text-foreground px-8 py-3.5 rounded-full font-body font-medium text-sm tracking-wide hover:bg-white/90 transition-colors"
           >
             View Menu
