@@ -19,7 +19,7 @@ const FALLBACK_POSTS = [
 
 export default function InstagramFeed() {
   const [posts, setPosts] = useState([]);
-  const [username, setUsername] = useState("@balicafe_miami");
+  const [username, setUsername] = useState("@balicafe_hollywood");
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {

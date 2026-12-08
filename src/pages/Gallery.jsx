@@ -1,6 +1,7 @@
 import React from "react";
 import Navbar from "../components/Navbar";
 import GallerySection from "../components/GallerySection";
+import InstagramFeed from "../components/InstagramFeed";
 import Footer from "../components/Footer";
 import { useSEO } from "@/lib/seo";
 
@@ -15,6 +16,7 @@ export default function Gallery() {
       <Navbar />
       <div className="pt-20">
         <GallerySection />
+        <InstagramFeed />
       </div>
       <Footer />
     </div>
