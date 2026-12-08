@@ -4,13 +4,13 @@ import { MapPin, Clock, Car } from "lucide-react";
 import { trackEvent, trackFbCustom, EVENTS } from "@/lib/analytics";
 
 const hours = [
-  { day: "Monday", time: "10:00 AM – 10:00 PM" },
-  { day: "Tuesday", time: "10:00 AM – 10:00 PM" },
-  { day: "Wednesday", time: "10:00 AM – 10:00 PM" },
-  { day: "Thursday", time: "10:00 AM – 10:00 PM" },
-  { day: "Friday", time: "10:00 AM – 3:00 PM" },
-  { day: "Saturday", time: "Closed" },
-  { day: "Sunday", time: "10:00 AM – 10:00 PM" },
+  { day: "Monday", time: "9:00 AM – 10:00 PM" },
+  { day: "Tuesday", time: "9:00 AM – 10:00 PM" },
+  { day: "Wednesday", time: "9:00 AM – 10:00 PM" },
+  { day: "Thursday", time: "9:00 AM – 10:00 PM" },
+  { day: "Friday", time: "9:00 AM – 2:00 PM" },
+  { day: "Saturday", time: "7:00 PM – 12:00 AM" },
+  { day: "Sunday", time: "9:00 AM – 10:00 PM" },
 ];
 
 export default function LocationSection() {

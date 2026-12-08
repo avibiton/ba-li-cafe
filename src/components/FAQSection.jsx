@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: "What are your hours?",
-    a: "We're open Sunday through Thursday from 10:00 AM to 10:00 PM, Friday from 10:00 AM to 3:00 PM, and closed on Saturday (Shabbat).",
+    a: "We're open Sunday through Thursday from 9:00 AM to 10:00 PM, Friday from 9:00 AM to 2:00 PM, and Saturday from 7:00 PM to 12:00 AM.",
   },
   {
     q: "Do you offer takeout and delivery?",

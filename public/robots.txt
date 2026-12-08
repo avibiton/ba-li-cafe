@@ -1,4 +1,25 @@
+# All crawlers
 User-agent: *
+Allow: /
+Disallow: /admin/
+
+# OpenAI / ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+
+# Google Search
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+
+# Bing and Microsoft Search
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+
+# Perplexity AI
+User-agent: PerplexityBot
 Allow: /
 Disallow: /admin/
 

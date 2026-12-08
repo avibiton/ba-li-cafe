@@ -46,46 +46,146 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Restaurant",
-      "name": "BALI Cafe",
-      "description": "Chalav Yisrael kosher dairy restaurant and coffee shop serving Israeli cuisine in Hollywood, FL. Fresh salads, shakshuka, pasta, sushi, juices, and artisanal coffee.",
-      "servesCuisine": ["Israeli", "Kosher", "Dairy", "Coffee", "Sushi"],
-      "priceRange": "$$",
-      "telephone": "+17544443770",
-      "url": "https://ba-licafe.com",
-      "menu": "https://ba-licafe.com/menu",
-      "acceptsReservations": "False",
-      "image": "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/51d2bc32e_generated_image.png",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "4433 Stirling Rd",
-        "addressLocality": "Hollywood",
-        "addressRegion": "FL",
-        "postalCode": "33314",
-        "addressCountry": "US"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 26.0493,
-        "longitude": -80.1847
-      },
-      "openingHoursSpecification": [
+      "@graph": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
-          "opens": "08:00",
-          "closes": "23:00"
+          "@type": [
+            "Restaurant",
+            "CafeOrCoffeeShop"
+          ],
+          "@id": "https://ba-licafe.com/#restaurant",
+          "name": "BALI Cafe",
+          "alternateName": [
+            "Ba-li Cafe",
+            "BALI Kosher Cafe"
+          ],
+          "url": "https://ba-licafe.com/",
+          "description": "BALI Cafe is an ORB-certified kosher dairy restaurant and coffee shop in Hollywood, Florida, specializing in authentic Israeli and Mediterranean cuisine. Offering Chalav Yisrael and Kemach Yoshon food, Israeli breakfast, shakshuka, sabich, fresh salads, pasta, sushi, desserts, fresh juices and artisanal coffee. Online ordering is available through Sauce, DoorDash and Uber Eats.",
+          "telephone": "+1-754-444-3770",
+          "priceRange": "$$",
+          "currenciesAccepted": "USD",
+          "servesCuisine": [
+            "Israeli",
+            "Mediterranean",
+            "Kosher",
+            "Kosher Dairy",
+            "Sushi"
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "4433 Stirling Rd",
+            "addressLocality": "Hollywood",
+            "addressRegion": "FL",
+            "postalCode": "33314",
+            "addressCountry": "US"
+          },
+          "logo": "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/35e997df6_BALI_LOGO.jpg",
+          "image": [
+            "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/c2b7a1dba_BALIbyadirnaphotography-45.JPG",
+            "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/ecdd8f5bf_BALIbyadirnaphotography-1.JPG"
+          ],
+          "hasMenu": "https://ba-licafe.com/menu",
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Sunday",
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday"
+              ],
+              "opens": "09:00",
+              "closes": "22:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Friday",
+              "opens": "09:00",
+              "closes": "14:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Saturday",
+              "opens": "19:00",
+              "closes": "00:00"
+            }
+          ],
+          "hasCertification": {
+            "@type": "Certification",
+            "name": "ORB Kosher Certification",
+            "description": "Kosher dairy, Chalav Yisrael and Kemach Yoshon.",
+            "issuedBy": {
+              "@type": "Organization",
+              "name": "Orthodox Rabbinical Board"
+            }
+          },
+          "hasMap": "https://share.google/4hgLYw6JzQnqgvuS1",
+          "sameAs": [
+            "https://share.google/4hgLYw6JzQnqgvuS1",
+            "https://www.getsauce.com/order/ba-li-cafe/menu",
+            "https://www.doordash.com/store/ba-li-kosher-cafe-fort-lauderdale-46319775/125023224/",
+            "https://www.ubereats.com/store/bali-kosher-cafe/EmFHqEiBVaKGtWXIT-HeBQ",
+            "https://www.instagram.com/balicafe_hollywood/"
+          ],
+          "potentialAction": [
+            {
+              "@type": "OrderAction",
+              "name": "Order from BALI Cafe through Sauce",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://www.getsauce.com/order/ba-li-cafe/menu"
+              }
+            },
+            {
+              "@type": "OrderAction",
+              "name": "Order from BALI Cafe through DoorDash",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://www.doordash.com/store/ba-li-kosher-cafe-fort-lauderdale-46319775/125023224/"
+              }
+            },
+            {
+              "@type": "OrderAction",
+              "name": "Order from BALI Cafe through Uber Eats",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://www.ubereats.com/store/bali-kosher-cafe/EmFHqEiBVaKGtWXIT-HeBQ"
+              }
+            }
+          ],
+          "mainEntityOfPage": {
+            "@id": "https://ba-licafe.com/#webpage"
+          }
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Friday",
-          "opens": "08:00",
-          "closes": "15:00"
+          "@type": "WebSite",
+          "@id": "https://ba-licafe.com/#website",
+          "url": "https://ba-licafe.com/",
+          "name": "BALI Cafe",
+          "alternateName": "Ba-li Kosher Cafe",
+          "description": "Official website of BALI Cafe, an ORB-certified kosher Israeli dairy restaurant and coffee shop in South Florida.",
+          "publisher": {
+            "@id": "https://ba-licafe.com/#restaurant"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://ba-licafe.com/#webpage",
+          "url": "https://ba-licafe.com/",
+          "name": "BALI Cafe - Kosher Israeli Restaurant and Coffee Shop",
+          "description": "Authentic Israeli cuisine, kosher dairy food, Chalav Yisrael, Israeli breakfast, fresh salads, pasta and specialty coffee in South Florida.",
+          "isPartOf": {
+            "@id": "https://ba-licafe.com/#website"
+          },
+          "about": {
+            "@id": "https://ba-licafe.com/#restaurant"
+          },
+          "mainEntity": {
+            "@id": "https://ba-licafe.com/#restaurant"
+          },
+          "inLanguage": "en-US"
         }
-      ],
-      "sameAs": [
-        "https://instagram.com/balicafe",
-        "https://facebook.com/balicafe"
       ]
     }
     </script>
@@ -112,7 +212,7 @@
         <p>4433 Stirling Rd, Hollywood, FL 33314</p>
         <p>Phone: (754) 444-3770</p>
         <p>Chalav Yisrael kosher dairy restaurant &amp; coffee shop.</p>
-        <p>Hours: Sun–Thu 8AM–11PM &middot; Fri 8AM–3PM &middot; Sat Closed</p>
+        <p>Hours: Sun–Thu 9AM–10PM &middot; Fri 9AM–2PM &middot; Sat 7PM–12AM</p>
         <p>Please enable JavaScript to view our full menu and website.</p>
       </div>
     </noscript>

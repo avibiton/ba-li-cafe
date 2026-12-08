@@ -91,10 +91,10 @@ export default function Footer() {
               Hours
             </h4>
             <div className="space-y-2 font-body text-sm text-background/60">
-              <p>Mon – Thu: 10AM – 10PM</p>
-              <p>Friday: 10AM – 3PM</p>
-              <p>Saturday: Closed</p>
-              <p>Sunday: 10AM – 10PM</p>
+              <p>Mon – Thu: 9AM – 10PM</p>
+              <p>Friday: 9AM – 2PM</p>
+              <p>Saturday: 7PM – 12AM</p>
+              <p>Sunday: 9AM – 10PM</p>
             </div>
           </div>
 
@@ -105,7 +105,7 @@ export default function Footer() {
             </h4>
             <div className="flex gap-3">
               <a
-                href="https://www.instagram.com/balicafe_miami?igsh=MWpiMHJ3Yzl1aGd6MA=="
+                href="https://www.instagram.com/balicafe_hollywood/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-background/10 flex items-center justify-center hover:bg-background/20 transition-colors">

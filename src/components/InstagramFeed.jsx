@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Instagram, Heart, MessageCircle, Loader2, ExternalLink, Play } from "lucide-react";
 import { base44 } from "@/api/base44Client";
 
-const INSTAGRAM_URL = "https://www.instagram.com/balicafe_miami?igsh=MWpiMHJ3Yzl1aGd6MA==";
+const INSTAGRAM_URL = "https://www.instagram.com/balicafe_hollywood/";
 
 const FALLBACK_POSTS = [
   { image_url: "https://media.base44.com/images/public/69ef94d7191be235637bbdb4/c022ee9d7_BALIbyadirnaphotography-67.JPG", permalink: INSTAGRAM_URL },
