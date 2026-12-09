@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Do you offer takeout and delivery?",
-    a: "Yes! We offer takeout by calling us directly. Online ordering is coming soon. Call (954) 123-4567 to place an order for pickup.",
+    a: "Yes! We offer takeout by calling us directly. Online ordering is coming soon. Call (754) 444-3770 to place an order for pickup.",
   },
   {
     q: "What type of food do you serve?",
@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "Do you take reservations?",
-    a: "We operate on a first-come, first-served basis. For large parties or special events, please call us at (954) 123-4567 and we'll do our best to accommodate you.",
+    a: "We operate on a first-come, first-served basis. For large parties or special events, please call us at (754) 444-3770 and we'll do our best to accommodate you.",
   },
 ];
 
