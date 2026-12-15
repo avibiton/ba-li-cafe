@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Shield, Award, Star, Utensils, Coffee } from "lucide-react";
 import { trackFb, trackFbCustom } from "@/lib/analytics";
 
-const PHONE = "+17544443770";
+const PHONE = "+17542225444";
 const DIRECTIONS_URL = "https://maps.google.com/?q=4433+Stirling+Rd+Hollywood+FL+33314";
 
 const trustItems = [

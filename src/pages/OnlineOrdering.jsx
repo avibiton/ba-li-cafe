@@ -10,7 +10,7 @@ export default function OnlineOrdering() {
   useSEO({
     title: "Order Online | BALI Cafe — Hollywood, FL Kosher Dairy Restaurant",
     description:
-      "Order online from BALI Cafe — kosher dairy restaurant in Hollywood, FL. Call (754) 444-3770 to place your takeout order. Israeli breakfast, salads, pasta, sushi & more.",
+      "Order online from BALI Cafe — kosher dairy restaurant in Hollywood, FL. Call (754) 222-5444 to place your takeout order. Israeli breakfast, salads, pasta, sushi & more.",
   });
   return (
     <div className="min-h-screen font-body flex flex-col">
@@ -36,7 +36,7 @@ export default function OnlineOrdering() {
             In the meantime, give us a call and we'll take care of you.
           </p>
           <a
-            href="tel:+17544443770"
+            href="tel:+17542225444"
             onClick={() => {
               trackEvent(EVENTS.PHONE_TAP);
               trackFb("Contact");

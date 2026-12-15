@@ -61,7 +61,7 @@ export default function Navbar() {
           )}
           <OrderOnlineMenu variant="outline" />
           <a
-            href="tel:+17544443770"
+            href="tel:+17542225444"
             onClick={() => {
               trackEvent(EVENTS.PHONE_TAP);
               trackFb("Contact");
@@ -102,7 +102,7 @@ export default function Navbar() {
           )}
             <OrderOnlineMenu variant="mobile" onSelect={() => setOpen(false)} />
             <a
-            href="tel:+17544443770"
+            href="tel:+17542225444"
             onClick={() => {
               trackEvent(EVENTS.PHONE_TAP);
               trackFb("Contact");
